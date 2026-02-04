@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "code-completion": {
+      "command": "python3",
+      "args": [
+        "run",
+        "/Users/vinu__more/Projects/mcp_for_code_completion/src/server.py",
+        "--transport=stdio"
+      ]
+    }
+  }
+}

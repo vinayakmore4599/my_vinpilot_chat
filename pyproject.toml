@@ -1,0 +1,31 @@
+[project]
+name = "mcp-code-completion"
+version = "0.1.0"
+description = "MCP server for code completion, debugging, and suggestions using Perplexity AI"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "websockets>=13.0",
+    "python-dotenv>=1.0.0",
+    "tiktoken>=0.8.0",
+    "astunparse>=1.6.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+]

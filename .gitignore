@@ -24,6 +24,8 @@ wheels/
 venv/
 env/
 ENV/
+.env/
+.venv/
 
 # MCP Cache
 .mcp_cache/
@@ -59,3 +61,4 @@ build/
 .coverage
 htmlcov/
 .pytest_cache/
+.env
